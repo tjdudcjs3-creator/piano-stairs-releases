@@ -1,9 +1,9 @@
 {
- "version": "0.5.0",
- "code": 7,
- "date": "2026-12-25",
- "windows": "PianoStairs_Setup_v0.5.0.exe",
- "windows_sha256": "8e8c8182e64a6d8df48903c60857b497444b47bb45634c0b4eb7792fd006e91a",
- "android": "PianoStairs_v0.5.0.apk",
- "android_sha256": "09ef5cd8510f613e7f2757cb76de0e3487376c89da018e04826c2ce1abcfdadf"
+ "version": "0.6.0",
+ "code": 8,
+ "date": "2026-12-26",
+ "windows": "PianoStairs_Setup_v0.6.0.exe",
+ "windows_sha256": "48a9d3b365b9c264f8c2f821e437d631a887737df131e97b1eb21d6634ac38bd",
+ "android": "PianoStairs_v0.6.0.apk",
+ "android_sha256": "d47152fc4c50de8d17c6dac87fb8e70be5a9f67ab0c839fc6fa1033be31e1220"
 }
